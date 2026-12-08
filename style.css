@@ -1,7 +1,7 @@
 
 *{box-sizing:border-box;margin:0;padding:0}
 :root{--navy:#0a224e;--blue:#0d7ff2;--blue2:#0a68cc;--ink:#131720;--grey:#44506a;--line:#c9d4e6}
-html{scroll-behavior:smooth}
+html{scroll-behavior:smooth;scroll-padding-top:130px}
 body{font-family:'Barlow',sans-serif;color:var(--ink);background:#fff;font-size:17px;line-height:1.55}
 img{max-width:100%;display:block}
 .wrap{max-width:1240px;margin:0 auto;padding:0 20px}
