@@ -161,3 +161,10 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,s
  .m-main{min-height:240px}
  .m-a,.m-b{height:114px}
 }
+
+/* Multi-page structure (Part A conversion): ordering page carries the quote
+   form alone (the full FAQ lives on faq.html), centred at its pictured width;
+   the sport-page panel WhatsApp link reuses the panel send-button style. */
+.ord-grid.single{grid-template-columns:minmax(0,680px);justify-content:center}
+.custpanel a.cp-send{display:block;text-align:center;text-decoration:none}
+.mp-rows{margin-top:0}
