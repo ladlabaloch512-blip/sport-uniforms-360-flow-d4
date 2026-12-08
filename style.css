@@ -10,7 +10,7 @@ img{max-width:100%;display:block}
 a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
 .header{background:#fff;position:sticky;top:0;z-index:60;box-shadow:0 1px 0 var(--line)}
 .hwrap{max-width:1240px;margin:0 auto;padding:0 20px;display:flex;align-items:center;gap:22px;min-height:88px}
-.brand img{width:78px;height:75px;object-fit:cover;border-radius:50%}
+.brand img{width:96px;height:92px;object-fit:cover;border-radius:50%}
 .dnav{display:flex;gap:19px;flex:1;flex-wrap:wrap}
 .dnav a{color:var(--navy);text-decoration:none;font-family:'Graduate',serif;font-size:14.5px;letter-spacing:.02em;text-transform:uppercase;padding:10px 2px}
 .dnav a.act{color:var(--blue)}
