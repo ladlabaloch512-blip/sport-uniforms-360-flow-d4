@@ -19,7 +19,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,s
 .hphone:hover{background:var(--blue2)}
 .burger{display:none;background:none;border:0;width:48px;height:48px;padding:12px;cursor:pointer}
 .burger span{display:block;height:3px;background:var(--navy);margin:5px 0}
-.drawer{background:#fff;border-bottom:0 solid var(--navy);padding:0 20px;max-height:0;overflow:hidden;visibility:hidden;transition:max-height .34s ease,padding .34s ease,border-bottom-width .34s ease,visibility 0s linear .34s}
+.drawer{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:0 solid var(--navy);padding:0 20px;max-height:0;overflow:hidden;visibility:hidden;transition:max-height .34s ease,padding .34s ease,border-bottom-width .34s ease,visibility 0s linear .34s}
 .drawer.open{max-height:720px;visibility:visible;padding:8px 20px 16px;border-bottom-width:3px;transition:max-height .34s ease,padding .34s ease,border-bottom-width .34s ease}
 .drawer nav{display:flex;flex-direction:column}
 .drawer a{color:var(--navy);text-decoration:none;font-family:'Graduate',serif;font-size:14.5px;text-transform:uppercase;padding:13px 4px;border-bottom:1px solid var(--line);min-height:44px}
@@ -168,3 +168,11 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,s
 .ord-grid.single{grid-template-columns:minmax(0,680px);justify-content:center}
 .custpanel a.cp-send{display:block;text-align:center;text-decoration:none}
 .mp-rows{margin-top:0}
+
+/* Part B mobile fix round (Chat 4 audit): 44px tap heights on phone widths
+   (footer nav links; header phone link; sport-page breadcrumbs) - tap area only. */
+@media(max-width:1020px){
+ .fnav a{display:inline-flex;align-items:center;min-height:44px}
+ .hphone{min-height:44px}
+ .crumb a{display:inline-flex;align-items:center;min-height:44px}
+}
