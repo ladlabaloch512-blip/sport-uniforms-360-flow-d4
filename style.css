@@ -176,3 +176,10 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,s
  .hphone{min-height:44px}
  .crumb a{display:inline-flex;align-items:center;min-height:44px}
 }
+
+/* Home extension (Snow's order): link-through rows and teaser text under
+   the pictured hero and sports strip. */
+.hm-more{text-align:center;margin-top:36px}
+.hm-more.left{text-align:left;margin-top:18px}
+.hm-more.tight{margin-top:0}
+.hm-p{max-width:62ch;margin-bottom:14px;color:#2b3446}
